@@ -1,0 +1,5 @@
+Date_Generated,flag_weldL1L2,flag_weldL2L3,flag_weldL3L4,flag_weldL4L5,flag_weldL5S1,offset_weldL1L2,offset_weldL2L3,offset_weldL3L4,offset_weldL4L5,offset_weldL5S1
+20250318_153829_438,false,false,false,false,false,10,10,10,0,0
+20250318_153829_438,false,false,false,false,false,10,10,10,0,0
+20250318_153829_438,false,false,false,false,false,10,10,10,0,0
+20250318_153829_438,false,false,false,false,false,10,10,10,0,0
